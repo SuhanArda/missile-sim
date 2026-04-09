@@ -1,61 +1,74 @@
-# Missile Sim
+# 🚀 Missile Sim
 
-A cinematic guided missile simulation built with Next.js and React. The app visualizes missile paths, target tracking, flares, and particle-based explosions in a full-screen canvas scene.
+![Next.js](https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
 
-## Features
+A cinematic, interactive guided missile simulation built with modern web technologies. This project visualizes complex tracking algorithms, defensive flares, and dynamic particle-based explosions in a highly responsive HTML5 full-screen canvas.
 
-- Responsive full-screen canvas simulation
-- Launch missiles with left click
-- Deploy flares with right click
-- Adjustable missile parameters via control panel
-- Real-time hit/miss tracking and proximity feedback
-- Smooth visual effects: trails, explosions, glow, and grid overlay
+![Missile Sim Screenshot](./screenshot.png)
 
-## Getting Started
+## ✨ Features
+
+- **🎯 Advanced Tracking:** Missiles dynamically guide themselves toward the user's cursor.
+- **🎇 Cinematic Effects:** Smooth visual feedback including glowing trails, particle explosions, and a retro grid overlay.
+- **🛡️ Defensive Flares:** Deploy flares to distract incoming missiles and watch the targeting logic react in real-time.
+- **🎛️ Interactive Dashboard:** Adjust simulation parameters (speed, turning rate, etc.) on the fly.
+- **📱 Fully Responsive:** The canvas automatically resizes to fit any screen or window size.
+
+---
+
+## 🛠️ Getting Started
+
+Follow these steps to get the simulation running on your local machine.
 
 ### Prerequisites
 
-- Node.js 18 or newer
-- npm
+Make sure you have Node.js installed (v18 or newer is recommended).
 
-### Install
+### Installation
 
-```bash
-npm install
-```
+1. Clone the repository and navigate into the project directory:
+   ```bash
+   git clone https://github.com/SuhanArda/missile-sim.git
+   cd missile-sim
+   ```
 
-### Run locally
+2. Install the required dependencies:
+   ```bash
+   npm install
+   ```
 
+### Running the App
+
+Start the development server:
 ```bash
 npm run dev
 ```
 
-Open `http://localhost:3000` in your browser.
+Open [http://localhost:3000](http://localhost:3000) in your browser to see the simulation in action!
 
-### Build for production
+---
 
-```bash
-npm run build
-```
+## 🎮 Controls
 
-## Controls
+| Action | Control | Description |
+| :--- | :--- | :--- |
+| **Launch Missile** | `Left Click` | Spawns a new missile targeting your cursor. |
+| **Deploy Flare** | `Right Click` | Drops a flare that interrupts missile tracking. |
+| **Guide Missiles** | `Mouse Move` | Missiles will dynamically update their paths to chase the cursor. |
+| **Reset Simulation** | `RESET_DATA` Button | Clears the canvas of all active missiles, flares, and particles. |
 
-- `Left click` → Launch missiles
-- `Right click` → Deploy flares
-- `Mouse move` → Guide missiles toward cursor
-- `RESET_DATA` → Clear current stats and missiles
-- `RESET_DEFAULTS` → Restore default simulation values
+---
 
-## Screenshot
+## 📂 Project Structure
 
-![Missile Sim Screenshot](./screenshot.png)
+- `app/page.tsx` — Core simulation logic, UI overlay, and Canvas rendering.
+- `app/layout.tsx` — Global Next.js layout wrapper.
+- `app/globals.css` — Global styles and custom CSS utilities.
 
-## Project Structure
+> **Note:** This project relies on custom CSS utilities rather than Tailwind CSS for rendering the simulation UI. All canvas-specific styling is handled directly within `page.tsx`.
 
-- `app/page.tsx` — main simulation UI and canvas logic
-- `app/layout.tsx` — global layout and CSS import
-- `app/globals.css` — global styles and utility classes
+---
 
-## Notes
-
-This project uses custom CSS utilities instead of Tailwind. Keep the canvas and overlay styles in `app/page.tsx` for the simulation UI.
+*Built by [Suhan Arda](https://github.com/SuhanArda)*

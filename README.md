@@ -48,13 +48,7 @@ npm run build
 
 ## Screenshot
 
-To add a screenshot on GitHub, save your image to the repository and reference it here with Markdown:
-
-```md
 ![Missile Sim Screenshot](./screenshot.png)
-```
-
-Then commit `screenshot.png` to the repository.
 
 ## Project Structure
 
